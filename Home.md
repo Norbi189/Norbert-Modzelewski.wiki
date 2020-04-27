@@ -1,6 +1,3 @@
 Welcome to the Norbert-Modzelewski wiki!
-Dobra panowie robota jest do zrobienia zacznijmy od : 
--Storzenia projektu strony (To już mamy )
--Znalezienie odpowiedniego tła 
-- Wymyślenie dobrych opisów do strony
-(później bedziemy dalej działać)
+Cel naszej strony to zrobienie strony z zamawianiem jedzenia i będziemy to pisać w HTML, CSS i JavaScript
+Narazie mamy strone główną i jedną podstronne
