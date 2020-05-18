@@ -1,3 +1,1 @@
-Welcome to the Norbert-Modzelewski wiki!
-Cel naszej strony to zrobienie strony z zamawianiem jedzenia i będziemy to pisać w HTML, CSS i JavaScript
-Narazie mamy strone główną i jedną podstronne
+Nasz projekt jest to stworzenie strony , która będzie nazywała się "KLOC EATS". W naszej stonie będzie stona będzie składała się z strony głównej oraz podstron takich jak: menu, kontakt oraz okazje. Nasza strona sprzedaje jedzenie z wielu gier. w tej stronie możesz wybrać potrawę z listy wszystkich dań oraz możesz zamówić lub kupic w punkcie który możesz zobaczyć w kontakcie. Do największych celów w tej stronie zaliczamy , żeby pisać ją w : HTML , CSS oraz w JavieScript. Do tej pory mamy zrobioną w naszej stronie: Strone główną i dwie podstronny takie jak kontakt w całości i menu w połowie chyba oraz zrobione są CSS-y tych podstron.
